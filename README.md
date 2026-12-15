@@ -33,32 +33,6 @@ As fases apresentam desafios que aumentam progressivamente, a partir da velocida
 
 
 
-## Demonstração do jogo
-
-A seguir, são apresentadas algumas capturas de tela das fases e das principais telas desenvolvidas no projeto.
-
-### Fase 1
-
-![Fase 1](Prints/fase1.png)
-
-### Fase 2
-
-![Fase 2](Prints/fase2.png)
-
-### Fase 3
-
-![Fase 3](Prints/fase3.png)
-
-### Tela de Game Over
-
-![Game Over](Prints/tela_gameover.png)
-
-### Tela final
-
-![Tela final](Prints/tela_final.png)
-
-
-
 ## Mecânicas principais
 
 - **Movimentação:** deslocamento horizontal pela fase.
@@ -101,6 +75,32 @@ A seguir, são apresentadas algumas capturas de tela das fases e das principais 
 5. Abra o projeto utilizando a versão Unity 6000.0.85f2.
 6. No painel Project, localize a pasta de cenas e abra a cena inicial do jogo; "Level 1".
 7. Clique em **Play** no Unity Editor para iniciar a execução.
+
+
+
+## Demonstração do jogo
+
+A seguir, são apresentadas algumas capturas de tela das fases e das principais telas desenvolvidas no projeto.
+
+### Fase 1
+
+![Fase 1](Prints/fase1.png)
+
+### Fase 2
+
+![Fase 2](Prints/fase2.png)
+
+### Fase 3
+
+![Fase 3](Prints/fase3.png)
+
+### Tela de Game Over
+
+![Game Over](Prints/tela_gameover.png)
+
+### Tela final
+
+![Tela final](Prints/tela_final.png)
 
 
 
